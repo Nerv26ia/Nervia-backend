@@ -1,0 +1,19 @@
+__pycache__
+.pyc
+.env
+venv/
+.venv/
+*.log
+# Explicit: ad-hoc `nohup ... >> publication-worker.nohup.log` (also matched by *.log)
+publication-worker.nohup.log
+*.sqlite3
+*.db
+*.bak
+*.swp
+.DS_Store
+.idea/
+.vscode/
+
+# Uploaded / generated campaign post images (local dev)
+data/post_media/
+app/data/post_media/
